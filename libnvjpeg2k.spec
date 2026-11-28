@@ -4,7 +4,7 @@
 %global         cuda_version 13
 
 Name:           libnvjpeg2k
-Version:        0.11.0.51
+Version:        0.12.0.58
 Release:        1%{?dist}
 Summary:        NVIDIA JPEG 2K decoder (nvJPEG2000)
 License:        NVIDIA EULA
@@ -90,6 +90,9 @@ sed -i \
 %{_libdir}/pkgconfig/nvjpeg2k.pc
 
 %changelog
+* Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 0.12.0.58-1
+- Update to 0.12.0.58.
+
 * Fri Aug 07 2026 Simone Caronni <negativo17@gmail.com> - 0.11.0.51-1
 - Update to 0.11.0.51.
 
